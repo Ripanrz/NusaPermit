@@ -1,0 +1,1 @@
+Placeholder for app/static/js/app.js
